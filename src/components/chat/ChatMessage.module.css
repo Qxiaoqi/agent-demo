@@ -1,0 +1,148 @@
+.bubble {
+  padding: 16px 20px;
+  border-radius: 20px;
+  animation: fadeIn 0.3s ease;
+  max-width: 85%;
+}
+
+.user {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  max-width: 70%;
+  border-bottom-right-radius: 6px;
+}
+
+.assistant {
+  align-self: flex-start;
+  background: rgba(30, 32, 40, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom-left-radius: 6px;
+}
+
+.error {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+.roleLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.roleIcon {
+  font-size: 14px;
+}
+
+.content {
+  font-size: 15px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+/* Tool Section */
+.toolSection {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.toggleBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: #10b981;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  padding: 4px 0;
+  transition: opacity 0.2s;
+}
+
+.toggleBtn:hover {
+  opacity: 0.8;
+}
+
+.toggleIcon {
+  font-size: 10px;
+}
+
+.stepsContainer {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stepItem {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.stepHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.stepIcon {
+  color: #f59e0b;
+}
+
+.stepName {
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  font-weight: 600;
+  color: #60a5fa;
+  font-size: 13px;
+}
+
+.stepDetail {
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stepRow {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.stepLabel {
+  color: rgba(255, 255, 255, 0.4);
+  min-width: 36px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.stepCode {
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #10b981;
+  word-break: break-all;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
